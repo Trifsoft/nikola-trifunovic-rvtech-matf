@@ -1,0 +1,20 @@
+{
+  "name": "aws",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/Trifsoft/nikola-trifunovic-rvtech-matf#readme",
+  "bugs": {
+    "url": "https://github.com/Trifsoft/nikola-trifunovic-rvtech-matf/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Trifsoft/nikola-trifunovic-rvtech-matf.git"
+  },
+  "license": "ISC",
+  "author": "Trifsoft",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
